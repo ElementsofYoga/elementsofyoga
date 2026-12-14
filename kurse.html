@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurse – Elements of Yoga</title>
+<meta name="description" content="Yogakurse für Einsteiger und Fortgeschrittene im Ackerbürgerhaus Bärnau. Krankenkassenzertifiziert.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <img src="bilder/logo-icon.webp" alt="" width="38" height="38">
+      Elements of Yoga
+    </a>
+    <button class="menu-toggle" aria-label="Menü öffnen" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="index.html">Start</a></li>
+      <li><a href="kurse.html" class="active">Kurse</a></li>
+      <li><a href="events.html">Events &amp; Workshops</a></li>
+      <li><a href="kontakt.html">Anmeldung &amp; Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <div class="page-hero">
+    <p class="eyebrow">Kurse</p>
+    <h1>Yoga hat viele Facetten. Finde deine.</h1>
+    <p>Somatic Yoga in festen Kursblöcken, dienstags im Ackerbürgerhaus Bärnau.</p>
+  </div>
+
+  <!-- ===================================================================
+       AKTUELLER KURSBLOCK: Bei einem neuen Block nur diesen Abschnitt ändern
+       (Titel, Startdatum, Anzahl Termine, Preis, Beschreibung, Bild)
+       =================================================================== -->
+  <section id="aktuell" class="kursblock">
+    <div class="wrap">
+      <div class="kb-head">
+        <img class="kb-bild" src="bilder/kursblock-aktuell.webp" alt="Rhythmen des Körpers, Somatisch Yoga im Ackerbürgerhaus Bärnau">
+        <div>
+          <p class="eyebrow">Aktueller Kursblock · Somatisch Yoga</p>
+          <h2>Rhythmen des Körpers</h2>
+          <p class="kb-claim">Finde zurück in deinen eigenen Takt.</p>
+          <ul class="kb-facts">
+            <li><span>Start</span><strong>Dienstag, 12. Januar 2027</strong></li>
+            <li><span>Umfang</span><strong>8 Wochen · 8 Termine à 75 Minuten</strong></li>
+            <li><span>Einsteiger</span><strong><a href="#einsteiger">18:00 Uhr</a></strong></li>
+            <li><span>Fortgeschrittene</span><strong><a href="#fortgeschrittene">19:30 Uhr</a></strong></li>
+            <li><span>Preis</span><strong>96 €</strong></li>
+            <li><span>Ort</span><strong>Ackerbürgerhaus Bärnau</strong></li>
+          </ul>
+          <p class="kb-kasse">Krankenkassenzertifiziert über die Zentrale Prüfstelle Prävention</p>
+          <p class="kb-btns"><a class="btn" href="kontakt.html#einsteiger">Platz sichern: Einsteiger</a> <a class="btn" href="kontakt.html#fortgeschrittene">Platz sichern: Fortgeschrittene</a></p>
+        </div>
+      </div>
+
+      <div class="kb-text">
+        <div>
+          <h3>Rhythmus verloren?</h3>
+          <p>Der Kopf ist voll, der Alltag läuft im Schnelldurchlauf, und dein Körper funktioniert einfach irgendwie mit. Wann hast du zuletzt wirklich hingespürt?</p>
+          <h3>Dein Winter-Geschenk an dich</h3>
+          <p>Mehr Körpergefühl, Momente echter Ruhe und kleine Übungen für deinen Alltag. Ein sanfter Weg aus dem Winter in den Frühling.</p>
+          <h3>Spüren statt leisten</h3>
+          <p><em>Soma</em> ist der Körper, so wie du ihn von innen erlebst. Beim somatischen Yoga bewegst du dich langsam und achtsam. Es geht nicht darum, wie eine Haltung aussieht, sondern wie sie sich anfühlt.</p>
+          <h3>Für dich, genau so, wie du bist</h3>
+          <ul class="kb-list">
+            <li>Keine Vorkenntnisse nötig</li>
+            <li>Kein Leistungsdruck, kein Vergleichen</li>
+            <li>Sanft, langsam und für jeden Körper anpassbar</li>
+          </ul>
+        </div>
+        <div class="kb-reise">
+          <h3>Deine Reise: 8 Wochen, 8 Rhythmen</h3>
+          <ol>
+            <li>Atemrhythmus</li>
+            <li>Herzschlag</li>
+            <li>Wiegen &amp; Schaukeln</li>
+            <li>Weit werden &amp; Zusammenziehen</li>
+            <li>Spannung &amp; Entspannung</li>
+            <li>Schnell &amp; Langsam</li>
+            <li>Die Pause</li>
+            <li>Dein eigener Rhythmus</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ========================= ENDE AKTUELLER KURSBLOCK ========================= -->
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Unsere Kurse</p>
+      <h2>Zwei Level, ein Abend</h2>
+      <p>Die Kurse laufen in festen Blöcken mit 8 oder 10 Einheiten à 75 Minuten, in der Regel dienstags. Alle Kurse sind krankenkassenzertifiziert über die Zentrale Prüfstelle Prävention, deine Krankenkasse kann sich an den Kosten beteiligen.</p>
+      <div class="cards">
+        <article class="card center" id="einsteiger">
+          <img class="round" src="bilder/yoga-einsteiger.webp" alt="Yoga für Einsteiger" loading="lazy">
+          <h3>Yoga für Einsteiger</h3>
+          <p>Für alle, die noch nie Yoga gemacht haben oder leichte körperliche Einschränkungen mitbringen. Wir gehen behutsam vor, und du lernst die Grundlagen in deinem eigenen Tempo.</p>
+          <div class="meta"><strong>Dienstags, 18:00 Uhr</strong><br>Blöcke mit 8 oder 10 Einheiten à 75 Minuten<br>Ackerbürgerhaus Bärnau<br><a href="#aktuell">Aktueller Block</a> · <a href="kontakt.html#einsteiger">Anmelden</a></div>
+        </article>
+        <article class="card center">
+          <img class="round" src="bilder/yoga-mittelstufe.webp" alt="Yoga für Sportliche, Medium Level" loading="lazy">
+          <h3>Yoga für Fortgeschrittene</h3>
+          <p>Für alle, die schon einmal Yoga praktiziert haben oder anderweitig sportlich aktiv sind. Fließende Sequenzen, mehr Kraft und Tiefe, und trotzdem immer Raum zum Spüren.</p>
+          <div class="meta"><strong>Dienstags, 19:30 Uhr</strong><br>Blöcke mit 8 oder 10 Einheiten à 75 Minuten<br>Ackerbürgerhaus Bärnau<br><a href="#aktuell">Aktueller Block</a> · <a href="kontakt.html#fortgeschrittene">Anmelden</a></div>
+        </article>
+      </div>
+      <div class="ort">
+        <div>
+          <p class="eyebrow">Kursort</p>
+          <h3>Ackerbürgerhaus Bärnau</h3>
+          <p>Unsere Kurse finden auf der Kulturbühne im Dachgeschoss des historischen Ackerbürgerhauses statt, mitten im Ortskern von Bärnau.</p>
+        </div>
+        <div>
+          <p><strong>Adresse</strong><br>Bischof-Senestrey-Str. 2<br>95671 Bärnau</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bischof-Senestrey-Str.+2%2C+95671+B%C3%A4rnau" target="_blank" rel="noopener">Route planen →</a><br>
+          <a href="https://www.facebook.com/ackerbuergerhaus/" target="_blank" rel="noopener">Ackerbürgerhaus Bärnau e.V. auf Facebook →</a></p>
+        </div>
+        <div class="galerie">
+          <img src="bilder/raum-1.webp" alt="Kulturbühne im Ackerbürgerhaus Bärnau, vorbereitet für eine Yogastunde" loading="lazy">
+          <img src="bilder/raum-2.webp" alt="Yogamatten unter den Holzbalken im Dachgeschoss" loading="lazy">
+          <img src="bilder/raum-3.webp" alt="Heller Raum mit Yogamatten bei Tageslicht" loading="lazy">
+          <img src="bilder/raum-4.webp" alt="Blick durch den Raum mit Holzdielen und Dachbalken" loading="lazy">
+        </div>
+      </div>
+      <p class="note">Neuigkeiten und kommende Termine findest du auch auf Instagram <a href="https://www.instagram.com/elements.ofyoga/" target="_blank" rel="noopener">@elements.ofyoga</a>. Fragen? <a href="kontakt.html">Schreib mir gern.</a></p>
+    </div>
+  </section>
+  <section class="alt">
+    <div class="wrap">
+      <p class="eyebrow">Im Froschzirkus</p>
+      <h2>Yoga rund um Schwangerschaft und Geburt</h2>
+      <p>Diese Kurse biete ich im Froschzirkus an. Alle Infos und die Anmeldung findest du dort.</p>
+      <div class="cards">
+        <article class="card center">
+          <img class="round" src="bilder/yoga-schwangere.webp" alt="Yoga für Schwangere" loading="lazy">
+          <h3>Yoga für Schwangere</h3>
+          <p>Sanft durch die Schwangerschaft, mit Atmung, Entspannung und Bewegung für dich und dein Baby.</p>
+          <div class="meta"><a href="https://www.froschzirkus.de" target="_blank" rel="noopener">Zum Froschzirkus →</a></div>
+        </article>
+        <article class="card center">
+          <img class="round" src="bilder/yoga-rueckbildung.webp" alt="Yoga zur Rückbildung" loading="lazy">
+          <h3>Yoga zur Rückbildung</h3>
+          <p>Behutsam wieder in deine Kraft finden, mit Fokus auf Beckenboden und Körpermitte.</p>
+          <div class="meta"><a href="https://www.froschzirkus.de" target="_blank" rel="noopener">Zum Froschzirkus →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <div><strong style="font-family:Georgia,serif;font-size:1.15rem;color:#fff">Elements of Yoga</strong><br>Bleib in deinem Element.</div>
+    <div><a href="index.html">Start</a> · <a href="kurse.html">Kurse</a> · <a href="events.html">Events</a> · <a href="kontakt.html">Kontakt</a> · <a href="https://www.instagram.com/elements.ofyoga/" target="_blank" rel="noopener">Instagram</a> · <a href="https://whatsapp.com/channel/0029Vb7iNf530LKKPcVpso0E" target="_blank" rel="noopener">WhatsApp-Kanal</a></div>
+  </div>
+  <div class="legal">
+    <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
+    <p style="margin-top:14px">© <span class="jahr"></span> Elements of Yoga · Katrin Hüttner</p>
+  </div>
+</footer>
+<script>document.querySelectorAll('.jahr').forEach(e=>e.textContent=new Date().getFullYear());</script>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impressum – Elements of Yoga</title>
+<meta name="description" content="Impressum">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <img src="bilder/logo-icon.webp" alt="" width="38" height="38">
+      Elements of Yoga
+    </a>
+    <button class="menu-toggle" aria-label="Menü öffnen" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="index.html">Start</a></li>
+      <li><a href="kurse.html">Kurse</a></li>
+      <li><a href="events.html">Events &amp; Workshops</a></li>
+      <li><a href="kontakt.html">Anmeldung &amp; Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section class="legal-page"><div class="narrow">
+    <h1>Impressum</h1>
+    <h2>Angaben gemäß § 5 DDG</h2>
+    <p>Katrin Hüttner<br>Elements of Yoga<br>Fichtestraße 76<br>92637 Weiden in der Oberpfalz</p>
+    <h2>Kontakt</h2>
+    <p>Telefon: 0151 11260958<br>E-Mail: <a href="mailto:elementsofyoga@web.de">elementsofyoga@web.de</a></p>
+    <h2>Umsatzsteuer-Identifikationsnummer</h2>
+    <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz:<br>DE325705026</p>
+    <h2>Verantwortlich für den Inhalt</h2>
+    <p>Katrin Hüttner, Anschrift wie oben</p>
+  </div></section>
+</main>
+<footer>
+  <div class="foot">
+    <div><strong style="font-family:Georgia,serif;font-size:1.15rem;color:#fff">Elements of Yoga</strong><br>Bleib in deinem Element.</div>
+    <div><a href="index.html">Start</a> · <a href="kurse.html">Kurse</a> · <a href="events.html">Events</a> · <a href="kontakt.html">Kontakt</a> · <a href="https://www.instagram.com/elements.ofyoga/" target="_blank" rel="noopener">Instagram</a> · <a href="https://whatsapp.com/channel/0029Vb7iNf530LKKPcVpso0E" target="_blank" rel="noopener">WhatsApp-Kanal</a></div>
+  </div>
+  <div class="legal">
+    <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
+    <p style="margin-top:14px">© <span class="jahr"></span> Elements of Yoga · Katrin Hüttner</p>
+  </div>
+</footer>
+<script>document.querySelectorAll('.jahr').forEach(e=>e.textContent=new Date().getFullYear());</script>
+
+</body>
+</html>

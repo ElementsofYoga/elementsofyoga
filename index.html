@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elements of Yoga – Katrin Hüttner</title>
+<meta name="claude:search" content="Website-Entwurf für ein Yoga-Angebot mit Unterseiten für Start, Kurse, Events und Anmeldung. Besucher lesen über die Lehrerin, sehen Kurse und Outdoor-Events und schicken ein Anmeldeformular ab. Erdige Orange- und Brauntöne mit runden Bildmotiven.">
+<meta name="description" content="Elements of Yoga: modernes, fließendes und naturverbundenes Yoga mit Katrin Hüttner. Somatic Yoga, krankenkassenzertifizierte Kurse, Events und Workshops.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <img src="bilder/logo-icon.webp" alt="" width="38" height="38">
+      Elements of Yoga
+    </a>
+    <button class="menu-toggle" aria-label="Menü öffnen" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="index.html" class="active">Start</a></li>
+      <li><a href="kurse.html">Kurse</a></li>
+      <li><a href="events.html">Events &amp; Workshops</a></li>
+      <li><a href="kontakt.html">Anmeldung &amp; Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <div class="hero">
+    <img class="hero-logo" src="bilder/logo.webp" alt="Logo Elements of Yoga mit den Symbolen der Elemente">
+    <p class="eyebrow">Yoga mit Katrin Hüttner</p>
+    <h1>Bleib in deinem Element</h1>
+    <p>Hör wieder auf deine innere Stimme. Modernes, fließendes Yoga, verbunden mit der Natur, getragen von Musik und gegründet auf fundiertem Wissen über deinen Körper.</p>
+    <a href="kurse.html" class="btn">Kurse entdecken</a>
+    <a href="kontakt.html" class="btn ghost">Anmelden</a>
+    <!-- NÄCHSTER KURSBLOCK (Startseite): bei neuem Block hier ändern -->
+    <p class="next"><strong>Nächster Kursblock: Rhythmen des Körpers</strong><br>ab Dienstag, 12. Januar 2027 in Bärnau<br><a href="kurse.html#einsteiger">Einsteiger 18:00 Uhr</a> · <a href="kurse.html#fortgeschrittene">Fortgeschrittene 19:30 Uhr</a> · <a href="kurse.html#aktuell">Mehr erfahren →</a></p>
+  </div>
+
+  <section id="ueber-mich">
+    <div class="wrap about">
+      <img class="portrait-img" src="bilder/katrin.webp" alt="Katrin Hüttner, Yogalehrerin und Gründerin von Elements of Yoga">
+      <div>
+        <p class="eyebrow">Wer bin ich?</p>
+        <h2>Hallo, ich bin Katrin.</h2>
+        <p>Yoga ist für mich eine Rückkehr zu dem, was uns ausmacht: Erde, Wasser, Feuer, Luft und der Raum dazwischen. Daher kommt der Name <em>Elements of Yoga</em>. In meinen Stunden geht es darum, wieder bei dir selbst anzukommen, statt eine perfekte Haltung zu erreichen.</p>
+        <p>Meine 500-Stunden-Yogalehrerausbildung habe ich bei Essence of Soma in München gemacht, einschließlich der Krankenkassenzertifizierung. Mein Schwerpunkt ist Somatic Yoga: achtsame, fließende Bewegung, bei der du lernst, deinen Körper von innen heraus wahrzunehmen. Dabei verbinde ich Atem und Bewegung mit fundiertem Wissen darüber, wie unser Körper funktioniert, und mit Musik, die den Raum trägt.</p>
+        <p>So entstehen Stunden, die dich kräftigen und zugleich zur Ruhe bringen, ganz gleich, ob du schon lange übst oder gerade erst anfängst.</p>
+        <div class="badge"><strong>Gut zu wissen:</strong> Meine Kurse sind von der Zentralen Prüfstelle Prävention zertifiziert. Deine Krankenkasse kann dir deshalb einen Teil der Kursgebühr erstatten. Wie viel und unter welchen Bedingungen, erfährst du direkt bei deiner Kasse.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <p class="eyebrow">Mein Angebot</p>
+      <h2>Wo möchtest du einsteigen?</h2>
+      <div class="teasers">
+        <a class="teaser" href="kurse.html"><img class="round" src="bilder/yoga-blockkurse.webp" alt="Yoga Blockkurse" loading="lazy"><h3>Kurse</h3><p>Regelmäßig üben, für Einsteiger und Fortgeschrittene.</p></a>
+        <a class="teaser" href="events.html"><img class="round" src="bilder/workshops-besondere-events.webp" alt="Workshops und besondere Events" loading="lazy"><h3>Events &amp; Workshops</h3><p>SUP-Yoga, Yoga am See, Lamaste und mehr.</p></a>
+        <a class="teaser" href="kontakt.html"><img class="round" src="bilder/flexible-anfragen.webp" alt="Flexible Anfragen für Einzelstunden und eigene Events" loading="lazy"><h3>Einzelstunde &amp; eigenes Event</h3><p>Schreib mir, und wir planen es gemeinsam.</p></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <div><strong style="font-family:Georgia,serif;font-size:1.15rem;color:#fff">Elements of Yoga</strong><br>Bleib in deinem Element.</div>
+    <div><a href="index.html">Start</a> · <a href="kurse.html">Kurse</a> · <a href="events.html">Events</a> · <a href="kontakt.html">Kontakt</a> · <a href="https://www.instagram.com/elements.ofyoga/" target="_blank" rel="noopener">Instagram</a> · <a href="https://whatsapp.com/channel/0029Vb7iNf530LKKPcVpso0E" target="_blank" rel="noopener">WhatsApp-Kanal</a></div>
+  </div>
+  <div class="legal">
+    <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
+    <p style="margin-top:14px">© <span class="jahr"></span> Elements of Yoga · Katrin Hüttner</p>
+  </div>
+</footer>
+<script>document.querySelectorAll('.jahr').forEach(e=>e.textContent=new Date().getFullYear());</script>
+
+</body>
+</html>

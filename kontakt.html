@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anmeldung & Kontakt – Elements of Yoga</title>
+<meta name="description" content="Anmeldung zu Kursen und Events bei Elements of Yoga.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <img src="bilder/logo-icon.webp" alt="" width="38" height="38">
+      Elements of Yoga
+    </a>
+    <button class="menu-toggle" aria-label="Menü öffnen" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="index.html">Start</a></li>
+      <li><a href="kurse.html">Kurse</a></li>
+      <li><a href="events.html">Events &amp; Workshops</a></li>
+      <li><a href="kontakt.html" class="active">Anmeldung &amp; Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <div class="page-hero">
+    <p class="eyebrow">Anmeldung &amp; Kontakt</p>
+    <h1>Ich freue mich auf dich</h1>
+    <p>Melde dich für einen Kurs oder ein Event an oder stell mir deine Fragen, ganz einfach per E-Mail, Telefon oder WhatsApp.</p>
+  </div>
+  <section>
+    <div class="wrap contact-grid">
+      <div>
+        <h2>So meldest du dich an</h2>
+        <p>Schreib mir einfach eine E-Mail oder eine Nachricht per WhatsApp. Mit den Buttons öffnet sich dein E-Mail-Programm mit einer vorbereiteten Nachricht.</p>
+        <div class="anmelde-wege">
+          <a id="einsteiger" class="btn" href="mailto:elementsofyoga@web.de?subject=Anmeldung%20Kursblock%3A%20Einsteiger%20%28Di%2018%3A00%29&body=Hallo%20Katrin%2C%0A%0Aich%20m%C3%B6chte%20mich%20gerne%20anmelden.%0A%0AName%3A%0ATelefon%3A%0A%0AViele%20Gr%C3%BC%C3%9Fe">Anmelden: Einsteiger (Di 18:00)</a>
+          <a id="fortgeschrittene" class="btn" href="mailto:elementsofyoga@web.de?subject=Anmeldung%20Kursblock%3A%20Fortgeschrittene%20%28Di%2019%3A30%29&body=Hallo%20Katrin%2C%0A%0Aich%20m%C3%B6chte%20mich%20gerne%20anmelden.%0A%0AName%3A%0ATelefon%3A%0A%0AViele%20Gr%C3%BC%C3%9Fe">Anmelden: Fortgeschrittene (Di 19:30)</a>
+          <a class="btn ghost" href="mailto:elementsofyoga@web.de?subject=Anfrage%20%C3%BCber%20elementsofyoga.de&body=Hallo%20Katrin%2C%0A%0A">Allgemeine Anfrage oder Event</a>
+        </div>
+        <p class="note">Oder ruf mich an bzw. schreib mir per WhatsApp: <a href="tel:+4915111260958">0151 11260958</a>. Ich melde mich so bald wie möglich bei dir.</p>
+      </div>
+      <aside class="contact-box">
+        <h3 style="margin-bottom:16px">Direkter Kontakt</h3>
+        <p><strong>Katrin Hüttner</strong></p>
+        <p>Telefon &amp; WhatsApp<br><a href="tel:+4915111260958">0151 11260958</a><br><a href="https://wa.me/4915111260958" target="_blank" rel="noopener">WhatsApp-Nachricht schreiben</a></p>
+        <p>E-Mail<br><a href="mailto:elementsofyoga@web.de">elementsofyoga@web.de</a></p>
+        <p>WhatsApp-Kanal<br><a href="https://whatsapp.com/channel/0029Vb7iNf530LKKPcVpso0E" target="_blank" rel="noopener">Elements of Yoga folgen</a></p>
+        <p>Instagram<br><a href="https://www.instagram.com/elements.ofyoga/" target="_blank" rel="noopener">@elements.ofyoga</a></p>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <div><strong style="font-family:Georgia,serif;font-size:1.15rem;color:#fff">Elements of Yoga</strong><br>Bleib in deinem Element.</div>
+    <div><a href="index.html">Start</a> · <a href="kurse.html">Kurse</a> · <a href="events.html">Events</a> · <a href="kontakt.html">Kontakt</a> · <a href="https://www.instagram.com/elements.ofyoga/" target="_blank" rel="noopener">Instagram</a> · <a href="https://whatsapp.com/channel/0029Vb7iNf530LKKPcVpso0E" target="_blank" rel="noopener">WhatsApp-Kanal</a></div>
+  </div>
+  <div class="legal">
+    <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
+    <p style="margin-top:14px">© <span class="jahr"></span> Elements of Yoga · Katrin Hüttner</p>
+  </div>
+</footer>
+<script>document.querySelectorAll('.jahr').forEach(e=>e.textContent=new Date().getFullYear());</script>
+</body>
+</html>
