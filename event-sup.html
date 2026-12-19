@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoga mit dem SUP – Elements of Yoga</title>
+<meta name="description" content="Yoga auf dem Stand-up-Paddleboard in Plößberg mit Elements of Yoga.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <img src="logo-icon.webp" alt="" width="38" height="38">
+      Elements of Yoga
+    </a>
+    <button class="menu-toggle" aria-label="Menü öffnen" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="index.html">Start</a></li>
+      <li><a href="kurse.html">Kurse</a></li>
+      <li><a href="events.html" class="active">Events &amp; Workshops</a></li>
+      <li><a href="kontakt.html">Anmeldung &amp; Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <div class="page-hero">
+    <p class="eyebrow"><a href="events.html">Events &amp; Workshops</a></p>
+    <h1>Yoga mit dem SUP</h1>
+    <p>Yoga auf dem Stand-up-Paddleboard in Plößberg: Balance, Wasser und ganz viel Leichtigkeit.</p>
+  </div>
+  <section>
+    <div class="wrap about">
+      <img class="round" style="max-width:380px" src="yoga-sup.webp" alt="Yoga mit dem SUP" loading="lazy">
+      <div>
+        <p class="eyebrow">Yoga auf dem Wasser</p>
+        <h2>Dein Board, das Wasser und du</h2>
+        <p>Auf dem Board wird jede Haltung zu einer kleinen Entdeckungsreise. Das Wasser bewegt sich, und dein Körper lernt ganz nebenbei, fein auszubalancieren. Deine Mitte wird gestärkt, und deine Aufmerksamkeit ist ganz im Moment.</p>
+        <p>Es geht nicht darum, perfekt zu stehen. Wackeln gehört dazu, und manchmal auch ein Lachen. Genau das macht SUP-Yoga so besonders: Du übst achtsam, spielerisch und mitten in der Natur.</p>
+        <p style="margin-top:24px"><a class="btn" href="mailto:elementsofyoga@web.de?subject=Anfrage%20Yoga%20mit%20dem%20SUP&body=Hallo%20Katrin%2C%0A%0Aich%20interessiere%20mich%20f%C3%BCr%20Yoga%20mit%20dem%20SUP.%0A%0AWunschtermin%3A%0AAnzahl%20Personen%3A%0AName%3A%0ATelefon%3A%0A%0AViele%20Gr%C3%BC%C3%9Fe">Per E-Mail anfragen</a></p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="video" style="margin-bottom:34px">
+        <p class="eyebrow">Einblick</p>
+        <h2>SUP-Yoga im Image-Film von Plößberg</h2>
+        <p>Im offiziellen Image-Film der Marktgemeinde Plößberg sind wir kurz auf dem SUP zu sehen. Hier siehst du genau diesen Ausschnitt.</p>
+        <div id="yt-box" style="position:relative;margin-top:18px;aspect-ratio:16/9;max-width:820px;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#4A3226,#C4622D);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:24px">
+          <div>
+            <button type="button" class="btn" onclick="ladeVideo()" style="border:none;cursor:pointer;font-size:1rem">▶ Video abspielen (YouTube)</button>
+            <p style="margin-top:14px;font-size:.88rem;max-width:520px;color:#fff">Mit dem Klick wird das Video von YouTube geladen. Dabei werden Daten an Google übertragen. Mehr dazu in der <a href="datenschutz.html" style="color:#fff;text-decoration:underline">Datenschutzerklärung</a>.</p>
+          </div>
+        </div>
+        <p style="margin-top:10px;font-size:.88rem;color:var(--brown-soft)">Video: „Image-Film Plößberg 2024“ · © Marktgemeinde Plößberg · <a href="https://www.youtube.com/watch?v=i6dEh5N2T6U&amp;t=56s" target="_blank" rel="noopener">auf YouTube ansehen</a></p>
+      </div>
+      <script>
+        function ladeVideo(){
+          var b=document.getElementById('yt-box');
+          b.style.padding='0';
+          b.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/i6dEh5N2T6U?start=56&end=66&autoplay=1&rel=0" title="Image-Film Plößberg 2024" referrerpolicy="strict-origin-when-cross-origin" style="width:100%;height:100%;border:0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+        }
+      </script>
+      <div class="hinweis">
+        <strong>Wann ist der nächste Termin?</strong>
+        <p>Da Yoga draußen sehr wetterabhängig ist, gebe ich die Termine immer einzeln bekannt, auf meinem <a href="https://whatsapp.com/channel/0029Vb7iNf530LKKPcVpso0E" target="_blank" rel="noopener">WhatsApp-Kanal</a> und auf <a href="https://www.instagram.com/elements.ofyoga/" target="_blank" rel="noopener">Instagram (@elements.ofyoga)</a>. Folge mir dort, dann verpasst du keinen Termin.</p>
+      </div>
+      <p style="margin-top:28px"><a class="btn ghost" href="events.html">← Zurück zu allen Events</a></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <div><strong style="font-family:Georgia,serif;font-size:1.15rem;color:#fff">Elements of Yoga</strong><br>Bleib in deinem Element.</div>
+    <div><a href="index.html">Start</a> · <a href="kurse.html">Kurse</a> · <a href="events.html">Events</a> · <a href="kontakt.html">Kontakt</a> · <a href="https://www.instagram.com/elements.ofyoga/" target="_blank" rel="noopener">Instagram</a> · <a href="https://whatsapp.com/channel/0029Vb7iNf530LKKPcVpso0E" target="_blank" rel="noopener">WhatsApp-Kanal</a></div>
+  </div>
+  <div class="legal">
+    <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
+    <p style="margin-top:14px">© <span class="jahr"></span> Elements of Yoga · Katrin Hüttner</p>
+  </div>
+</footer>
+<script>document.querySelectorAll('.jahr').forEach(e=>e.textContent=new Date().getFullYear());</script>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lamaste – Elements of Yoga</title>
+<meta name="description" content="Lamaste: Yoga inmitten von Lamas und Alpakas mit Elements of Yoga.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <img src="logo-icon.webp" alt="" width="38" height="38">
+      Elements of Yoga
+    </a>
+    <button class="menu-toggle" aria-label="Menü öffnen" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu">
+      <li><a href="index.html">Start</a></li>
+      <li><a href="kurse.html">Kurse</a></li>
+      <li><a href="events.html" class="active">Events &amp; Workshops</a></li>
+      <li><a href="kontakt.html">Anmeldung &amp; Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <div class="page-hero">
+    <p class="eyebrow"><a href="events.html">Events &amp; Workshops</a></p>
+    <h1>Lamaste</h1>
+    <p>Yoga inmitten von Lamas und Alpakas bei den Pirker Alpakas in Pirk: ein besonderes Erlebnis für Herz und Seele.</p>
+  </div>
+  <section>
+    <div class="wrap about">
+      <img class="round" style="max-width:380px" src="lamaste.webp" alt="Lamaste, Yoga inmitten von Lamas und Alpakas" loading="lazy">
+      <div>
+        <p class="eyebrow">Yoga mit tierischer Begleitung</p>
+        <h2>Entschleunigen mit Lamas und Alpakas</h2>
+        <p>Lamas und Alpakas strahlen eine wunderbare Ruhe aus. Wenn sie neugierig um dich herumstehen, fällt es ganz leicht, den Alltag hinter dir zu lassen und im Hier und Jetzt anzukommen.</p>
+        <p>Wir üben achtsam und in deinem Tempo, und zwischendurch bleibt Zeit, die Tiere zu beobachten und einfach zu genießen. Ein Erlebnis, das bleibt und garantiert ein Lächeln ins Gesicht zaubert.</p>
+        <p style="margin-top:24px"><a class="btn" href="mailto:elementsofyoga@web.de?subject=Anfrage%20Lamaste&body=Hallo%20Katrin%2C%0A%0Aich%20interessiere%20mich%20f%C3%BCr%20Lamaste.%0A%0AWunschtermin%3A%0AAnzahl%20Personen%3A%0AName%3A%0ATelefon%3A%0A%0AViele%20Gr%C3%BC%C3%9Fe">Per E-Mail anfragen</a></p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="ort">
+        <div>
+          <p class="eyebrow">Ort</p>
+          <h3>Pirker Alpakas</h3>
+          <p>Lamaste findet bei den Pirker Alpakas statt, einem Alpaka- und Lama-Erlebnishof in der nördlichen Oberpfalz.</p>
+        </div>
+        <div>
+          <p><strong>Adresse</strong><br>Pirkerziegelhütte 8<br>92712 Pirk</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Pirkerziegelh%C3%BCtte+8%2C+92712+Pirk" target="_blank" rel="noopener">Route planen →</a><br>
+          <a href="https://pirker-alpakas.de/" target="_blank" rel="noopener">Pirker Alpakas im Internet →</a></p>
+        </div>
+      </div>
+      <div class="hinweis">
+        <strong>Wann ist der nächste Termin?</strong>
+        <p>Da Yoga draußen sehr wetterabhängig ist, gebe ich die Termine immer einzeln bekannt, auf meinem <a href="https://whatsapp.com/channel/0029Vb7iNf530LKKPcVpso0E" target="_blank" rel="noopener">WhatsApp-Kanal</a> und auf <a href="https://www.instagram.com/elements.ofyoga/" target="_blank" rel="noopener">Instagram (@elements.ofyoga)</a>. Folge mir dort, dann verpasst du keinen Termin.</p>
+      </div>
+      <p style="margin-top:28px"><a class="btn ghost" href="events.html">← Zurück zu allen Events</a></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <div><strong style="font-family:Georgia,serif;font-size:1.15rem;color:#fff">Elements of Yoga</strong><br>Bleib in deinem Element.</div>
+    <div><a href="index.html">Start</a> · <a href="kurse.html">Kurse</a> · <a href="events.html">Events</a> · <a href="kontakt.html">Kontakt</a> · <a href="https://www.instagram.com/elements.ofyoga/" target="_blank" rel="noopener">Instagram</a> · <a href="https://whatsapp.com/channel/0029Vb7iNf530LKKPcVpso0E" target="_blank" rel="noopener">WhatsApp-Kanal</a></div>
+  </div>
+  <div class="legal">
+    <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
+    <p style="margin-top:14px">© <span class="jahr"></span> Elements of Yoga · Katrin Hüttner</p>
+  </div>
+</footer>
+<script>document.querySelectorAll('.jahr').forEach(e=>e.textContent=new Date().getFullYear());</script>
+
+</body>
+</html>
